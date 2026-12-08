@@ -29,7 +29,6 @@ body {
   line-height: 1.5;
 }
 
-
 /* ---------- Header ---------- */
 header {
   border-bottom: 1px solid #BDBDBD;
@@ -73,7 +72,6 @@ nav a[aria-current="page"] {
   text-decoration: underline;
   text-underline-offset: 6px;
 }
-
 
 /* ---------- Main ---------- */
 main {
