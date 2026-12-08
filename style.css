@@ -322,3 +322,28 @@ footer a {
     font-size: 28px;
   }
 }
+
+/* ---------- Placar (jogos.html) ---------- */
+.placar-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.placar-form label {
+  font-weight: 600;
+  color: #1F1F1F;
+}
+
+.placar-form input {
+  width: 64px;
+  padding: 10px;
+  border: 2px solid #0B4F32;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  color: #0B4F32;
+}
