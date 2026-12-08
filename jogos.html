@@ -26,32 +26,56 @@
     </div>
   </header>
 
-
   <!-- Conteúdo principal -->
   <main>
 
     <section id="hero" aria-labelledby="jogos-titulo">
       <div>
-        <p>Grupo A · Caminho da Seleção</p>
-        <h1 id="jogos-titulo">Jogos do Brasil</h1>
-        <p>Confira as datas e os estádios da fase de grupos e deixe o seu palpite para a estreia.</p>
+        <p>Grupo A · 64 partidas no torneio</p>
+        <h1 id="jogos-titulo">Jogos do Brasil e Fases Finais</h1>
+        <p>O Brasil faz toda a primeira fase no eixo Rio, São Paulo e Brasília. Os adversários serão definidos no sorteio oficial da FIFA.</p>
       </div>
     </section>
 
     <section id="explore" aria-labelledby="calendario-titulo">
-      <h2 id="calendario-titulo">Fase de grupos</h2>
+      <h2 id="calendario-titulo">Fase de grupos — Seleção Brasileira</h2>
       <div>
         <article>
-          <h3>24 de junho de 2027</h3>
-          <p>Brasil x A definir — Maracanã (Rio de Janeiro)</p>
+          <h3>1ª rodada · 24 de junho (quinta)</h3>
+          <p><strong>Brasil x A definir</strong></p>
+          <p>Estádio do Maracanã — Rio de Janeiro (abertura oficial)</p>
         </article>
         <article>
-          <h3>29 de junho de 2027</h3>
-          <p>Brasil x A definir — Arena Itaquera (São Paulo)</p>
+          <h3>2ª rodada · 29 de junho (terça)</h3>
+          <p><strong>Brasil x A definir</strong></p>
+          <p>Arena Itaquera — São Paulo</p>
         </article>
         <article>
-          <h3>4 de julho de 2027</h3>
-          <p>Brasil x A definir — Estádio Nacional (Brasília)</p>
+          <h3>3ª rodada · 4 de julho (domingo)</h3>
+          <p><strong>Brasil x A definir</strong></p>
+          <p>Estádio Nacional — Brasília</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="explore" aria-labelledby="mata-mata-titulo">
+      <h2 id="mata-mata-titulo">Datas do mata-mata</h2>
+      <div>
+        <article>
+          <h3>Oitavas de final</h3>
+          <p>10 a 13 de julho de 2027, com jogos nas 8 cidades-sede.</p>
+        </article>
+        <article>
+          <h3>Quartas de final</h3>
+          <p>16 e 17 de julho, no Rio de Janeiro, Belo Horizonte, Fortaleza e São Paulo.</p>
+        </article>
+        <article>
+          <h3>Semifinais</h3>
+          <p>20 de julho em São Paulo (Arena Itaquera) e 21 de julho no Rio de Janeiro (Maracanã).</p>
+        </article>
+        <article>
+          <h3>Disputa do 3º lugar e Final</h3>
+          <p>3º lugar em 24 de julho (São Paulo) e grande final em 25 de julho no Maracanã.</p>
         </article>
       </div>
     </section>
@@ -60,18 +84,18 @@
       <div>
         <h2 id="palpite-titulo">Seu palpite para a estreia</h2>
         <p id="resultado-palpite">Escolha o placar do Brasil no Maracanã e salve na tela.</p>
-        <div>
+        <div class="placar-form">
           <label for="gols-brasil">Brasil</label>
           <input type="number" id="gols-brasil" min="0" max="20" value="2">
-          <label for="gols-adversario">Adversário</label>
+          <span>x</span>
           <input type="number" id="gols-adversario" min="0" max="20" value="0">
+          <label for="gols-adversario">Adversário</label>
         </div>
       </div>
       <button type="button" id="btn-palpite" class="btn-primary">Salvar palpite</button>
     </section>
 
   </main>
-
 
   <!-- Rodapé -->
   <footer>
